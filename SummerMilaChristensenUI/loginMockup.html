@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Assets -->
+    <link href="assets/styles/styles.css" rel="stylesheet" type="text/css">
+    <script defer src="assets/java/java.js"></script>
+    <title>Summer Mila loginMockup</title>
+</head>
+
+<body id="login">
+
+    <!-- Konami Title and logo -->
+    <div class="container">
+        <img class="mx-auto d-block" src="assets/images/Screenshot.png">
+        <h2 class="text-center">KONAMI CODERS </h2>
+    </div>
+
+    <!-- Invalid credentials -->
+    <div id="errorMsg" class="error-message"></div>
+
+    <!-- Username and password field -->
+    <form id="loginForm">
+        <input type="text" id="username" name="username" placeholder="Username" required />
+        <input type="password" id="password" name="password" placeholder="Password" required />
+        <button type="submit" class="signin">SIGN IN</button>
+    </form>
+
+    <!-- Forgot password -->
+    <div class="forgot-password">
+        <a href="#">forgot password?</a>
+    </div>
+
+    <!-- Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <h3>LOGIN SUCCESSFUL</h3>
+            <button class="close-btn" id="closeModalBtn">Continue</button>
+        </div>
+    </div>
+</body>
+
+</html>
